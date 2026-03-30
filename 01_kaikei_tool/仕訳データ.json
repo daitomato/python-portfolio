@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-01-05",
+    "description": "売上計上",
+    "debit_account": "売掛金",
+    "debit_amount": 110000,
+    "credit_account": "売上高",
+    "credit_amount": 110000
+  },
+  {
+    "date": "2026-01-10",
+    "description": "仕入計上",
+    "debit_account": "仕入高",
+    "debit_amount": 55000,
+    "credit_account": "買掛金",
+    "credit_amount": 55000
+  },
+  {
+    "date": "2026-01-15",
+    "description": "売掛金回収",
+    "debit_account": "現金",
+    "debit_amount": 110000,
+    "credit_account": "売掛金",
+    "credit_amount": 110000
+  },
+  {
+    "date": "2026-01-20",
+    "description": "買掛金支払",
+    "debit_account": "買掛金",
+    "debit_amount": 55000,
+    "credit_account": "現金",
+    "credit_amount": 55000
+  },
+  {
+    "date": "2026-01-25",
+    "description": "給与支払",
+    "debit_account": "給与",
+    "debit_amount": 300000,
+    "credit_account": "現金",
+    "credit_amount": 300000
+  },
+  {
+    "date": "2026-01-31",
+    "description": "売上計上",
+    "debit_account": "売掛金",
+    "debit_amount": 220000,
+    "credit_account": "売上高",
+    "credit_amount": 220000
+  }
+]
